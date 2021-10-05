@@ -17,7 +17,7 @@ amx_gag [nickname | STEAM_ID | userID | IP] <reason> <time> <flags>
 
 Пример: 
 ```sh
-amx_gag Player Флуд 60 ac 
+amx_gag "Player" "Флуд" "60" "ac"
 ```
 _(блокируем игроку с ником Player, общий и голосовой чат с причиной "Флуд" на 1 час)_
 
